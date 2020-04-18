@@ -1,4 +1,4 @@
-Welcome to the airdcpp-webclient wiki! The wiki can be used to share community-made guides, e.g. for integrating the application with third-party software.
+Welcome to the airdcpp-webclient wiki! The wiki can be used to share community-made guides, e.g. for integrating the application with third-party software. Feel free to edit or improve the existing documentation.
 
 ## Proxy server configuration
 
