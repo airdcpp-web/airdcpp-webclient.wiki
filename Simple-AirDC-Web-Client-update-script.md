@@ -1,4 +1,4 @@
-A very simple update script you can use to update your airdc to update to either stable or develop build
+A very simple update script you can use to update your AirDC++ Web Client to update to either stable or develop build
 
 You may find a more updated version on my GitHub Gist: https://gist.github.com/peps1/5a3439704c6f37802796f3e83c8675d6
 
