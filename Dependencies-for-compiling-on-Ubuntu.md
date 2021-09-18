@@ -10,6 +10,10 @@
 
 The installation command is targeted for Ubuntu 20.04 LTS. For installation on newer distributions, please see the [Notes](#notes) section below.
 
+### Compiling
+
+You should follow the generic [compiling instructions](https://airdcpp-web.github.io/docs/installation/compiling.html).
+
 #### Notes
 
 * `libtbb-dev` is an optional dependency as it's not available for all processor architectures (such as armv6).
