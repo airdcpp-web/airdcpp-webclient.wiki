@@ -16,3 +16,7 @@ Proxying the request can make sense if you have multiple web applications (or an
 [Example site config for nginx](https://github.com/airdcpp-web/airdcpp-webclient/wiki/nginx-proxy-configuration)
 
 [Example site config for Apache](https://github.com/airdcpp-web/airdcpp-webclient/wiki/Apache-proxy-configuration)
+
+## Miscellaneous scripts
+
+[Update script](https://github.com/airdcpp-web/airdcpp-webclient/wiki/Simple-AirDC-Web-Client-update-script)
