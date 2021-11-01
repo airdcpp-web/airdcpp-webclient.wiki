@@ -2,7 +2,7 @@ Welcome to the airdcpp-webclient wiki! The wiki can be used to share community-m
 
 ## Compiling/installation
 
-It's generally recommended to use the provided [portable binaries](http://airdcpp-web.github.io/docs/installation/dependencies-ubuntu.html) on Linux if no distribution-specific package is available.
+It's generally recommended to use the provided [portable binaries](http://airdcpp-web.github.io/docs/installation/linux-binaries.html) on Linux if no distribution-specific package is available.
 
 [Compiling and installing AirDC in FreeBSD FreeNAS jail](https://github.com/airdcpp-web/airdcpp-webclient/wiki/Compiling-and-installing-AirDC---in-FreeBSD-FreeNAS-jail)
 
