@@ -6,8 +6,6 @@ It's generally recommended to use the provided [portable binaries](http://airdcp
 
 [Compiling and installing AirDC in FreeBSD FreeNAS jail](https://github.com/airdcpp-web/airdcpp-webclient/wiki/Compiling-and-installing-AirDC---in-FreeBSD-FreeNAS-jail)
 
-[Installing dependencies for compiling on Ubuntu](https://github.com/airdcpp-web/airdcpp-webclient/wiki/Dependencies-for-compiling-on-Ubuntu)
-
 
 ## Proxy server configuration
 
